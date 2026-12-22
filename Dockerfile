@@ -1,12 +1,12 @@
 FROM coturn/coturn:4.19.2-r0-debian@sha256:ccdbc51e6f072130b0fc9eebda21f8d026d0a25581746c52557e887818011a3f AS coturn
 
-FROM crashvb/supervisord:202610210041@sha256:689d6c587164f57d8ea8888265850c3d6c65e020d345a82f772eacfed9ec0f82
+FROM crashvb/supervisord:202612221604@sha256:c34c3308e38aeea845695ff009b75200fa7d03b8adb0697c09f08971f34ae560
 ARG org_opencontainers_image_created=undefined
 ARG org_opencontainers_image_revision=undefined
 LABEL \
 	org.opencontainers.image.authors="Richard Davis <crashvb@gmail.com>" \
-	org.opencontainers.image.base.digest="sha256:689d6c587164f57d8ea8888265850c3d6c65e020d345a82f772eacfed9ec0f82" \
-	org.opencontainers.image.base.name="crashvb/supervisord:202610210041" \
+	org.opencontainers.image.base.digest="sha256:c34c3308e38aeea845695ff009b75200fa7d03b8adb0697c09f08971f34ae560" \
+	org.opencontainers.image.base.name="crashvb/supervisord:202612221604" \
 	org.opencontainers.image.created="${org_opencontainers_image_created}" \
 	org.opencontainers.image.description="Image containing coturn." \
 	org.opencontainers.image.licenses="Apache-2.0" \
